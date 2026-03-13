@@ -14,7 +14,7 @@ botao.addEventListener("click", ()=> {
     else{
         const li = document.createElement("li")
 
-    li.textContent = input.value
+    li.innerText = input.value
 
     lista.appendChild(li)
 
