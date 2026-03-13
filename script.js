@@ -1,11 +1,8 @@
-const inputnome = document.getElementById("inputNome")
-const btnComprar = document.getElementById("btnComprar")
-const mensagem = document.getElementById("mensagem")
+let texto = document.getElementById("texto")
+let botao = document.getElementById("botao")
 
 botao.addEventListener("click", () =>{
 
-    const nome = inputnome.value
+    texto.textContent = "Texto alterado com JavaScript!"
 
-    mensagem.innerText = "Seja bem vindo " + nome
-
-});
+})
