@@ -1,11 +1,17 @@
-const inputnome = document.getElementById("inputNome")
-const btnComprar = document.getElementById("btnComprar")
-const mensagem = document.getElementById("mensagem")
+let input = document.getElementById("inputItem")
+let botao = document.getElementById("botao")
+let lista = document.getElementById("lista")
 
-botao.addEventListener("click", () =>{
+botao.addEventListener("click", ()=> {
 
-    const nome = inputnome.value
+    const texto = input.value
 
-    mensagem.innerText = "Seja bem vindo " + nome
+    const li = document.createElement("li")
 
-});
+    li.innerText = texto
+
+    lista.appendChild(li)
+
+    input.value = ""
+
+})
